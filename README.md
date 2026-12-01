@@ -1,12 +1,12 @@
-# 🔢 Multitude & String Analyzer (C++ Projects)
+## Multitude & String Analyzer (C++ Projects)
 
 This repository contains **multiple beginner-friendly C++ programs** for array and string analysis. It includes set operations, basic statistics, and string manipulations — all implemented with standard C++ tools, without external libraries.
 
 ---
 
-## 🧠 Project Overview
+## Project Overview
 
-### 1. Multitude Calculator
+#### 1. Multitude Calculator
 A program that performs set operations on two arrays `A` and `B`:
 
 - Common elements (intersection)
@@ -14,7 +14,7 @@ A program that performs set operations on two arrays `A` and `B`:
 - Subtraction (A - B and B - A)
 - Addition (concatenation + sorting)
 
-### 2. Array Analyzer
+#### 2. Array Analyzer
 A utility to analyze and transform a list of integers:
 
 - Sort (bubble sort)
@@ -27,7 +27,7 @@ A utility to analyze and transform a list of integers:
 - Find element by value and position
 - Find two biggest numbers
 
-### 3. String Analyzer
+#### 3. String Analyzer
 A simple string analysis tool that:
 
 - Calculates length
@@ -37,7 +37,7 @@ A simple string analysis tool that:
 
 ---
 
-## 🚀 How to Run
+### How to Run
 
 ```bash
 make
