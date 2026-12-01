@@ -4,8 +4,6 @@ This repository contains **multiple beginner-friendly C++ programs** for array a
 
 ---
 
-## Project Overview
-
 #### 1. Multitude Calculator
 A program that performs set operations on two arrays `A` and `B`:
 
